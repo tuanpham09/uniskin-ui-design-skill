@@ -1,0 +1,432 @@
+{
+  "base": {
+    "designWidth": 375,
+    "grid": 4,
+    "minContrast": 4.5,
+    "minTouch": 48,
+    "spacingBase": 4
+  },
+  "palettes": [
+    {
+      "id": "ocean",
+      "name": "Ocean",
+      "bestFor": "Biển / công nghệ",
+      "colors": {
+        "bg": "#F0F9FF",
+        "surface": "#FFFFFF",
+        "text": "#0C4A6E",
+        "muted": "#475569",
+        "primary": "#0369A1",
+        "accent": "#0EA5E9"
+      }
+    },
+    {
+      "id": "forest",
+      "name": "Forest",
+      "bestFor": "Môi trường / sức khỏe",
+      "colors": {
+        "bg": "#F0FDF4",
+        "surface": "#FFFFFF",
+        "text": "#14532D",
+        "muted": "#475569",
+        "primary": "#15803D",
+        "accent": "#22C55E"
+      }
+    },
+    {
+      "id": "sunset",
+      "name": "Sunset",
+      "bestFor": "Ẩm thực / hoàng hôn",
+      "colors": {
+        "bg": "#FFF7ED",
+        "surface": "#FFFFFF",
+        "text": "#431407",
+        "muted": "#57534E",
+        "primary": "#C2410C",
+        "accent": "#F59E0B"
+      }
+    },
+    {
+      "id": "mono",
+      "name": "Mono",
+      "bestFor": "Tối giản / công nghệ",
+      "colors": {
+        "bg": "#FFFFFF",
+        "surface": "#F8FAFC",
+        "text": "#111111",
+        "muted": "#525252",
+        "primary": "#111111",
+        "accent": "#2563EB"
+      }
+    },
+    {
+      "id": "rose",
+      "name": "Rose",
+      "bestFor": "Làm đẹp / hẹn hò",
+      "colors": {
+        "bg": "#FFF1F2",
+        "surface": "#FFFFFF",
+        "text": "#4C0519",
+        "muted": "#57534E",
+        "primary": "#BE123C",
+        "accent": "#FDA4AF"
+      }
+    },
+    {
+      "id": "teal",
+      "name": "Teal",
+      "bestFor": "Sức khỏe / năng suất",
+      "colors": {
+        "bg": "#F0FDFA",
+        "surface": "#FFFFFF",
+        "text": "#134E4A",
+        "muted": "#44403C",
+        "primary": "#0F766E",
+        "accent": "#2DD4BF"
+      }
+    },
+    {
+      "id": "lavender",
+      "name": "Lavender",
+      "bestFor": "Học hành / trẻ em",
+      "colors": {
+        "bg": "#F5F3FF",
+        "surface": "#FFFFFF",
+        "text": "#2E1065",
+        "muted": "#44403C",
+        "primary": "#6D28D9",
+        "accent": "#A78BFA"
+      }
+    },
+    {
+      "id": "honey",
+      "name": "Honey",
+      "bestFor": "Ăn uống / cà phê",
+      "colors": {
+        "bg": "#FFFBEB",
+        "surface": "#FFFFFF",
+        "text": "#451A03",
+        "muted": "#57534E",
+        "primary": "#92400E",
+        "accent": "#FBBF24"
+      }
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "bestFor": "Tài chính / môi trường",
+      "colors": {
+        "bg": "#F0FDF4",
+        "surface": "#FFFFFF",
+        "text": "#052E16",
+        "muted": "#44403C",
+        "primary": "#166534",
+        "accent": "#4ADE80"
+      }
+    },
+    {
+      "id": "graphite",
+      "name": "Graphite",
+      "bestFor": "Công việc / dữ liệu",
+      "colors": {
+        "bg": "#F8FAFC",
+        "surface": "#FFFFFF",
+        "text": "#0F172A",
+        "muted": "#475569",
+        "primary": "#334155",
+        "accent": "#94A3B8"
+      }
+    }
+  ],
+  "skins": [
+    {
+      "button": {
+        "height": 48,
+        "position": "bottom-full-width"
+      },
+      "colors": {
+        "accent": "#DBEAFE",
+        "bg": "#FFFFFF",
+        "muted": "#64748B",
+        "primary": "#2563EB",
+        "surface": "#F6F8FB",
+        "text": "#0F172A"
+      },
+      "id": "clean",
+      "layout": "single-column, large whitespace, CTA full-width at bottom",
+      "motion": {
+        "durationMs": 200,
+        "easing": "system"
+      },
+      "name": "Clean Minimal",
+      "radius": {
+        "button": 12,
+        "card": 12,
+        "pill": 999
+      },
+      "typography": {
+        "body": 17,
+        "caption": 12,
+        "title": 28,
+        "font": "system"
+      },
+      "shadow": {
+        "light": "0 1px 2px rgba(15,23,42,0.06)",
+        "medium": "0 2px 8px rgba(15,23,42,0.08)"
+      }
+    },
+    {
+      "button": {
+        "height": 56,
+        "position": "center-large"
+      },
+      "colors": {
+        "accent": "#FF6B00",
+        "bg": "#FFF7E6",
+        "muted": "#5B5B5B",
+        "primary": "#C2410C",
+        "surface": "#FFFFFF",
+        "text": "#111111"
+      },
+      "id": "bold",
+      "layout": "offset hero, big round CTA centre, sticker cards",
+      "motion": {
+        "durationMs": 250,
+        "easing": "spring"
+      },
+      "name": "Bold Playful",
+      "radius": {
+        "button": 999,
+        "card": 20,
+        "pill": 999
+      },
+      "typography": {
+        "body": 17,
+        "caption": 12,
+        "title": 28,
+        "font": "system"
+      },
+      "shadow": {
+        "light": "0 1px 3px rgba(15,23,42,0.08)",
+        "medium": "0 4px 12px rgba(15,23,42,0.10)"
+      }
+    },
+    {
+      "button": {
+        "height": 52,
+        "position": "floating-pill-bottom"
+      },
+      "colors": {
+        "accent": "#FBCFE8",
+        "bg": "#EEF4FF",
+        "muted": "#475569",
+        "primary": "#4F46E5",
+        "surface": "#FFFFFFCC",
+        "text": "#1E293B"
+      },
+      "id": "soft",
+      "layout": "glass cards over soft gradient, floating pill CTA",
+      "motion": {
+        "durationMs": 250,
+        "easing": "ease-out"
+      },
+      "name": "Soft Glass",
+      "radius": {
+        "button": 999,
+        "card": 24,
+        "pill": 999
+      },
+      "typography": {
+        "body": 17,
+        "caption": 12,
+        "title": 28,
+        "font": "system"
+      },
+      "shadow": {
+        "light": "0 1px 2px rgba(15,23,42,0.05)",
+        "medium": "0 2px 10px rgba(15,23,42,0.07)"
+      }
+    },
+    {
+      "button": {
+        "height": 44,
+        "position": "top-right-small + text-link"
+      },
+      "colors": {
+        "accent": "#B45309",
+        "bg": "#FFFFFF",
+        "muted": "#6B7280",
+        "primary": "#111111",
+        "surface": "#FAFAF8",
+        "text": "#111111"
+      },
+      "id": "editorial",
+      "layout": "large serif headline, large image, minimal CTA",
+      "motion": {
+        "durationMs": 300,
+        "easing": "ease-in-out"
+      },
+      "name": "Editorial Premium",
+      "radius": {
+        "button": 4,
+        "card": 4,
+        "pill": 4
+      },
+      "typography": {
+        "body": 17,
+        "caption": 12,
+        "title": 28,
+        "font": "serif-system"
+      },
+      "shadow": {
+        "light": "0 1px 2px rgba(15,23,42,0.04)",
+        "medium": "0 1px 4px rgba(15,23,42,0.06)"
+      }
+    },
+    {
+      "button": {
+        "height": 44,
+        "position": "header-compact"
+      },
+      "colors": {
+        "accent": "#E2E8F0",
+        "bg": "#F8FAFC",
+        "muted": "#64748B",
+        "primary": "#0F2A5C",
+        "surface": "#FFFFFF",
+        "text": "#0F172A"
+      },
+      "id": "pro",
+      "layout": "two-column dense list, compact header CTA",
+      "motion": {
+        "durationMs": 150,
+        "easing": "linear"
+      },
+      "name": "Compact Pro",
+      "radius": {
+        "button": 8,
+        "card": 8,
+        "pill": 8
+      },
+      "typography": {
+        "body": 16,
+        "caption": 11,
+        "title": 24,
+        "font": "system"
+      },
+      "shadow": {
+        "light": "0 1px 2px rgba(15,23,42,0.05)",
+        "medium": "0 2px 6px rgba(15,23,42,0.07)"
+      }
+    },
+    {
+      "id": "warm",
+      "name": "Warm Cozy",
+      "colors": {
+        "accent": "#FED7AA",
+        "bg": "#FFF8F0",
+        "muted": "#57534E",
+        "primary": "#9A3412",
+        "surface": "#FFFFFF",
+        "text": "#292524"
+      },
+      "radius": {
+        "button": 16,
+        "card": 16,
+        "pill": 999
+      },
+      "typography": {
+        "body": 17,
+        "caption": 12,
+        "font": "serif-system",
+        "title": 28
+      },
+      "button": {
+        "height": 48,
+        "position": "bottom-full-width"
+      },
+      "motion": {
+        "durationMs": 250,
+        "easing": "ease-out"
+      },
+      "layout": "warm card stack, serif title, soft shadow, generous whitespace",
+      "shadow": {
+        "light": "0 1px 2px rgba(15,23,42,0.05)",
+        "medium": "0 2px 10px rgba(15,23,42,0.08)"
+      }
+    },
+    {
+      "id": "mono",
+      "name": "Mono Brutalist",
+      "colors": {
+        "accent": "#2563EB",
+        "bg": "#FFFFFF",
+        "muted": "#525252",
+        "primary": "#111111",
+        "surface": "#FAFAFA",
+        "text": "#111111"
+      },
+      "radius": {
+        "button": 0,
+        "card": 0,
+        "pill": 0
+      },
+      "typography": {
+        "body": 17,
+        "caption": 12,
+        "font": "system",
+        "title": 28
+      },
+      "button": {
+        "height": 52,
+        "position": "bottom-full-width"
+      },
+      "motion": {
+        "durationMs": 150,
+        "easing": "linear"
+      },
+      "layout": "black-and-white, thick borders, no shadow, full-width black CTA",
+      "shadow": {
+        "light": "none",
+        "medium": "none"
+      }
+    },
+    {
+      "id": "vivid",
+      "name": "Vivid Pop",
+      "colors": {
+        "accent": "#C026D3",
+        "bg": "#FDF4FF",
+        "muted": "#44403C",
+        "primary": "#BE185D",
+        "surface": "#FFFFFF",
+        "text": "#3B0764"
+      },
+      "radius": {
+        "button": 16,
+        "card": 16,
+        "pill": 999
+      },
+      "typography": {
+        "body": 17,
+        "caption": 12,
+        "font": "system",
+        "title": 28
+      },
+      "button": {
+        "height": 52,
+        "position": "center-large"
+      },
+      "motion": {
+        "durationMs": 250,
+        "easing": "spring"
+      },
+      "layout": "one vivid CTA centre, single accent, rest muted, playful sticker card",
+      "shadow": {
+        "light": "0 1px 3px rgba(15,23,42,0.06)",
+        "medium": "0 3px 10px rgba(15,23,42,0.09)"
+      }
+    }
+  ],
+  "version": "0.1.0"
+}

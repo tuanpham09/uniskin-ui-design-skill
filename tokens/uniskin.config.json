@@ -1,0 +1,169 @@
+{
+  "background": {
+    "color": "#FFFFFF",
+    "mode": "white",
+    "note": "Nền màu có công tắc bật/tắt — mặc định TẮT (mode=white, nền trắng #FFFFFF). Chỉ bật nền màu của palette khi user yêu cầu rõ (mode=color, color=<màu bg của palette>)."
+  },
+  "border": {
+    "components": {
+      "buttonPrimary": {
+        "style": "none",
+        "width": 1
+      },
+      "buttonSecondary": {
+        "style": "full",
+        "width": 1
+      },
+      "card": {
+        "style": "full",
+        "width": 1
+      },
+      "chip": {
+        "style": "full",
+        "width": 1
+      },
+      "divider": {
+        "style": "bottom",
+        "width": 1
+      },
+      "input": {
+        "style": "full",
+        "width": 1
+      },
+      "listRow": {
+        "style": "bottom",
+        "width": 1
+      }
+    },
+    "note": "Kiểu viền (user chốt 01/12/2026 ~00:41) + border theo loại thành phần (user chốt 01/12/2026 ~00:47): style full (viền đủ 4 cạnh, mặc định) | top (chỉ viền trên) | bottom (chỉ viền dưới) | left (chỉ viền trái, kiểu accent bar) | right (chỉ viền phải) | none (không viền, phân tách bằng khoảng trắng/bóng). width: 1 (thin, mặc định) | 2 (medium) | 3 (thick). style/width ở cấp này là mặc định chung; components ghi đè từng loại thành phần — card full 1, input full 1 (focus: 2px primary), buttonPrimary none (nổi bằng màu nền + bóng), buttonSecondary full 1, listRow bottom 1, divider bottom 1, chip full 1. Màu viền lấy từ tokens.colors.border. Xem references/color-system.md §11 và §11b.",
+    "style": "full",
+    "width": 1
+  },
+  "components": {
+    "accordion": "1",
+    "autocomplete": "below",
+    "backButton": "icon-label",
+    "breadcrumb": "compact",
+    "buttonLoading": "spinner-label",
+    "calendar": "month",
+    "chart": "bar",
+    "collapsible": "1",
+    "comment": "1",
+    "dangerButton": "solid",
+    "datePicker": "month",
+    "dropdown": "sheet",
+    "fab": "single",
+    "fileUpload": "button",
+    "ghostButton": "bordered",
+    "image": "rounded",
+    "map": "static",
+    "nav": "bottom-tab",
+    "note": "Thành phần đã chọn sẵn để dùng sau (user chốt 01/12/2026 ~00:54, mở rộng 27 thành phần 01/12/2026 ~00:58): dropdown (sheet mặc định | menu | search), nav (bottom-tab mặc định | pill | rail | top | fab-notch | segmented | side-nav), toast (bottom mặc định | top | left | right), fab (single mặc định | speed-dial | extended | draggable). Điều hướng: breadcrumb compact (mặc định) | full | dropdown; pagination numbers | prev-next (mặc định) | infinite; stepper dots (mặc định) | numbered | bar; backButton icon | icon-label (mặc định) | text. Dữ liệu: table clean (mặc định) | zebra | card; progress bar (mặc định) | ring | text; chart bar (mặc định) | line | spark; image rounded (mặc định) | full-bleed | thumb; videoPlayer minimal (mặc định) | full | vertical. Ngày/giờ: datePicker month (mặc định) | wheel | typed; timePicker wheel (mặc định) | clock | typed; calendar month (mặc định) | multi | events. Form: slider single (mặc định) | range | withInput; fileUpload dragdrop | button (mặc định) | camera; autocomplete below (mặc định) | rich | fullscreen; map static (mặc định) | interactive | withList. Nút: ghostButton bordered (mặc định) | text-only | tinted; dangerButton solid (mặc định) | outlined | text-only-2step; buttonLoading spinner-label (mặc định) | spinner-verb | collapse-circle. Phản hồi: tooltip short-dark (mặc định) | titled | with-shortcut; popover action-menu (mặc định) | titled-card | filter-panel; spinner ring (mặc định) | ring-label | dots; notification list (mặc định) | grouped-day | unread-only. Nội dung (số style 1/2/3, xem references/accordion-comment.md §6): accordion 1 (mặc định, dòng chia viền dưới) | 2 (card gập) | 3 (chỉ 1 mục mở); collapsible 1 (mặc định, xem thêm trong dòng) | 2 (khối gập có viền) | 3 (gập từng bước); rating 1 (mặc định, sao lớn chạm chọn) | 2 (sao + chữ mô tả) | 3 (thanh phân bổ điểm); comment 1 (mặc định, một cột phẳng) | 2 (lồng cấp trả lời) | 3 (nổi bật bình luận hay nhất). Lock cũ thiếu key mới vẫn dùng được — rơi về mặc định. Mở rộng: radio/checkbox/multi-select theo references/form-controls.md (agent tự chọn theo ngữ cảnh khi chưa lock). Xem references/setup-wizard.md mục Thành phần; check C15 kiểm giá trị hợp lệ + token sinh ra khớp.",
+    "notification": "list",
+    "pagination": "prev-next",
+    "popover": "action-menu",
+    "progress": "bar",
+    "rating": "1",
+    "slider": "single",
+    "spinner": "ring",
+    "stepper": "dots",
+    "table": "clean",
+    "timePicker": "wheel",
+    "toast": "bottom",
+    "tooltip": "short-dark",
+    "videoPlayer": "minimal"
+  },
+  "custom": {
+    "background": "#FFFFFF",
+    "border": "#CBD5E1",
+    "button": "#0369A1",
+    "note": "Màu custom của user — lớp đè lên palette/style đang lock (xem references/custom-colors.md). Lock mẫu này để đúng màu palette Ocean để minh họa schema; user chưa custom thì block này có thể xóa, check C9 sẽ bỏ qua.",
+    "primary": "#0369A1",
+    "secondary": "#475569",
+    "text": "#0C4A6E"
+  },
+  "locked": true,
+  "lockedAt": "2026-12-01",
+  "mascot": {
+    "enabled": false,
+    "note": "Mascot/nền nhân vật — mặc định TẮT (enabled=false), chỉ bật khi user yêu cầu rõ. Khi bật, agent TỰ TẠO ảnh background nền + link/asset mascot KHÁC NHAU cho phù hợp từng loại app và từng màn (không dùng một mascot cố định cho mọi app), và TỰ CHỌN VỊ TRÍ đặt cho hợp lý theo từng màn — không phải lúc nào cũng ở cuối màn. position: auto (mặc định — agent tự chọn theo màn: login top-right/center, dashboard bottom-right, chat center, settings bottom-left...) | top-right | bottom-right | center | bottom-left. Xem references/background-mascot.md.",
+    "position": "auto"
+  },
+  "note": "Lock mẫu. Style clean (bố cục) + palette Ocean (màu). Trong project thật, agent chạy UniSkin setup (hoặc python3 scripts/setup.py) và để user chọn style + palette rồi mới ghi lock này. Sau khi lock, mọi màn đều dùng style + palette này.",
+  "palette": "Ocean",
+  "shadow": {
+    "mode": "on",
+    "note": "Công tắc bóng đổ — mặc định BẬT (mode=on) + kiểu soft (mặc định, nhẹ). Tắt (mode=off) thì toàn app phẳng, không bóng ở thẻ/nút/ô nhập. style: soft (nhẹ, mặc định) | lifted (nổi) | tinted (nhuốm màu primary) | hard (cứng, lệch góc, không blur — cho Mono) — xem references/color-system.md §10.",
+    "style": "soft"
+  },
+  "style": "clean",
+  "tokens": {
+    "colors": {
+      "accent": "#0EA5E9",
+      "bg": "#FFFFFF",
+      "border": "#CBD5E1",
+      "error": "#DC2626",
+      "muted": "#475569",
+      "onPrimary": "#FFFFFF",
+      "primary": "#0369A1",
+      "success": "#15803D",
+      "surface": "#FFFFFF",
+      "text": "#0C4A6E",
+      "warning": "#B45309"
+    },
+    "fab": {
+      "draggable": false,
+      "main": 56,
+      "mini": 40,
+      "position": "bottom-right-16",
+      "speedDialMax": 3,
+      "staggerMs": 50,
+      "type": "single"
+    },
+    "icon": {
+      "set": "lucide",
+      "sizeLarge": 24,
+      "sizeNormal": 20,
+      "stroke": 2
+    },
+    "motion": {
+      "durationMs": 200,
+      "easing": "system"
+    },
+    "nav": {
+      "badgeMax": "99+",
+      "barHeight": 56,
+      "iconSize": 24,
+      "maxTabs": 5,
+      "type": "bottom-tab"
+    },
+    "radius": {
+      "button": 12,
+      "card": 12,
+      "pill": 999
+    },
+    "shadow": {
+      "light": "0 1px 2px rgba(15,23,42,0.06)",
+      "medium": "0 2px 8px rgba(15,23,42,0.08)"
+    },
+    "spacing": {
+      "base": 4,
+      "gap": 12,
+      "section": 24
+    },
+    "typography": {
+      "body": 17,
+      "button": 16,
+      "caption": 12,
+      "display": 32,
+      "font": "system",
+      "fontEditorialTitle": "serif-system",
+      "lineHeight": 1.5,
+      "subtitle": 20,
+      "title": 28
+    }
+  },
+  "variants": {
+    "note": "Biến thể màn đã chọn — OPT-IN TỪNG MÀN (user chốt 01/12/2026 ~00:52): lock CHỈ ghi màn nào user đã chọn rõ (VD {\"login\": 3}); màn nào thiếu key thì agent tự dùng biến thể 1 mặc định, không hỏi lại. login: 1 form giữa màn | 2 logo lớn + form dưới | 3 chia đôi hình + form | 4 SĐT/OTP | 5 social nổi bật | 6 mascot (chỉ khi mascot bật) | 7 illustration split | 8 wave | 9 minimal mono | 10 segmented card | 11 editorial image (7-11 từ ảnh mẫu Tuấn gửi ~01:03, xem references/reference-analysis-login.md). dashboard: 1 thống kê | 2 danh sách | 3 mascot (chỉ khi mascot bật). chat: 1 bong bóng | 2 danh sách cuộc trò chuyện. settings và màn khác: chỉ có biến thể 1. `UniSkin login variant 3` chỉ đổi variant cho login; `UniSkin variant clear <màn>` bỏ chọn về mặc định. Xem references/variants.md; check C14 kiểm số hợp lệ + biến thể Mascot đòi mascot bật."
+  }
+}
